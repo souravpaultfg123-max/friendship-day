@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Friendship Day</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#4facfe,#6a11cb);
+overflow:hidden;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:35px;
+border-radius:20px;
+text-align:center;
+color:white;
+width:90%;
+max-width:400px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+font-size:32px;
+margin-bottom:10px;
+}
+
+h2{
+margin:15px 0;
+color:#FFD700;
+}
+
+p{
+font-size:17px;
+line-height:1.6;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#6a11cb;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#msg{
+display:none;
+margin-top:20px;
+font-size:18px;
+font-weight:bold;
+animation:fade 1s;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🤝 Happy Friendship Day 🤝</h1>
+
+<h2>Anik ❤️ Priyangshu</h2>
+
+<p>
+Thank you for being the best friends in my life.<br><br>
+No matter what happens,<br>
+our friendship will always stay strong. 💙
+</p>
+
+<button onclick="showMsg()">🎁 Open Surprise</button>
+
+<div id="msg">
+🌟 Happy Friendship Day, Anik & Priyangshu! 🌟<br><br>
+You both are not just my friends, you are my family and my brothers. ❤️<br><br>
+
+<b>— From Sourav 💙</b>
+</div>
+
+</div>
+
+<script>
+function showMsg(){
+document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
